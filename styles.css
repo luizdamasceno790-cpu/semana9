@@ -1,0 +1,100 @@
+
+/* Página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+
+/* Área de controles */
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+
+/* Inputs e select */
+input,
+select,
+button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+
+/* Botão */
+button {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+
+/* Lista de produtos */
+#product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    width: 220px;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+/* Imagem */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Título do card */
+.card-title {
+    font-size: 20px;
+    color: #222;
+}
+
+
+/* Destaque */
+.highlight {
+    border: 3px solid red;
+    transform: scale(1.02);
+}
+
+
+/* Área de detalhes */
+#product-details {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}

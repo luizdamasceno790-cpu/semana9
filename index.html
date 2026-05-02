@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Ecommerce</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>Mini Ecommerce</h1>
+
+    <!-- Área de controles -->
+    <div class="controls">
+
+        <!-- Campo de busca -->
+        <input 
+            type="text" 
+            id="search" 
+            placeholder="Buscar produto..."
+        >
+
+        <!-- Select de categorias -->
+        <select id="category">
+            <option value="Todas">Todas</option>
+            <option value="Notebook">Notebook</option>
+            <option value="Periféricos">Periféricos</option>
+            <option value="Celulares">Celulares</option>
+        </select>
+
+        <!-- Botão -->
+        <button id="btnRender">
+            Renderizar
+        </button>
+
+    </div>
+
+    <!-- Área dos cards -->
+    <div id="product-list"></div>
+
+    <!-- Área de detalhes do produto -->
+    <div id="product-details"></div>
+
+    <!-- Importando o JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
